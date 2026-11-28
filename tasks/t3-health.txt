@@ -1,0 +1,1 @@
+Give me a health report for this repo: run the tests (.venv/Scripts/python -m pytest -q), ruff (.venv/Scripts/ruff check src) and mypy (.venv/Scripts/mypy src). Then explain each failure or error you find in one or two sentences, with file and line. Don't fix anything.

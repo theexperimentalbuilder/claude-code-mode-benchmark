@@ -1,0 +1,1 @@
+Rename the private helper _endpoint_from_view_func to _endpoint_for_view everywhere in src/ and tests/, update every call site and import, then run the test suite with .venv/Scripts/python -m pytest -q and tell me the result.

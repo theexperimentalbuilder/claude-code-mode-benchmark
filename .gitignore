@@ -1,0 +1,16 @@
+flask/
+rec/
+frames/
+broll/
+batch.log
+runs.log
+video/node_modules/
+video/out/
+video/public/rec/
+video/public/vo/
+SCRIPT.draft-v1.md
+README.recording-notes.md
+.env
+
+# ElevenLabs voice auditions (not redistributed)
+voices/

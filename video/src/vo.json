@@ -1,0 +1,210 @@
+[
+ {
+  "id": "vo01",
+  "section": "Hook",
+  "text": "Anthropic just added a hidden setting to Claude Code. It's called Code Mode, it's off by default, and it changes how Claude uses every tool. We tested it on a real open-source codebase: sixteen recorded sessions, every token counted. With Code Mode on, Claude was twenty-two percent cheaper on every task we gave it. But when we dug into the logs, most of that saving didn't come from where everyone says it does.",
+  "words": 73,
+  "est_s": 29.33,
+  "audio_s": 23.92
+ },
+ {
+  "id": "vo02",
+  "section": "What Code Mode is",
+  "text": "Normally, Claude Code works in a loop. It asks for a tool, like a search. It waits. It reads the whole result. Then it asks for the next tool. Every step is another trip to the model, and every result piles up in its context.",
+  "words": 45,
+  "est_s": 18.35,
+  "audio_s": 14.48
+ },
+ {
+  "id": "vo03",
+  "section": "What Code Mode is",
+  "text": "Code Mode changes that. Claude writes one small JavaScript program. The program runs the searches, edits the files, runs the tests, and hands back only what Claude needs to read.",
+  "words": 30,
+  "est_s": 12.46,
+  "audio_s": 11.28
+ },
+ {
+  "id": "vo04",
+  "section": "What Code Mode is",
+  "text": "The idea isn't new. Cloudflare did it for MCP, and Anthropic's own engineers showed one workflow dropping from a hundred and fifty thousand tokens to two thousand. What's new is that it now runs inside your own Claude Code session.",
+  "words": 40,
+  "est_s": 16.39,
+  "audio_s": 14.16
+ },
+ {
+  "id": "vo05",
+  "section": "How to turn it on",
+  "text": "You need Claude Code version two point one point three two three or newer, the native install, and an interactive terminal. It doesn't work in VS Code, in the desktop app, or in headless mode. Set one environment variable, Claude Code Experimental Code Mode, to one. The first time, Claude Code shows this screen. Read it, because one line here matters later.",
+  "words": 62,
+  "est_s": 25.01,
+  "audio_s": 21.6
+ },
+ {
+  "id": "vo06",
+  "section": "How to turn it on",
+  "text": "A repo you clone can't switch this on for you, because project settings ignore the flag. And to see the code Claude writes, press Control-O.",
+  "words": 25,
+  "est_s": 10.5,
+  "audio_s": 8.72
+ },
+ {
+  "id": "vo07",
+  "section": "The test",
+  "text": "We cloned Flask, the Python web framework: twenty-four source files, about ten thousand lines, and nearly five hundred tests. Same model, Sonnet five point five. Same prompts. The repo is reset before every run. Every task runs twice with Code Mode off and twice with it on. Then a script reads Claude Code's own session logs and adds up every token, so none of these numbers are estimates.",
+  "words": 68,
+  "est_s": 27.37,
+  "audio_s": 24.24
+ },
+ {
+  "id": "vo08",
+  "section": "The test",
+  "text": "Four tasks. Three are the kind Anthropic says Code Mode is built for. The fourth is a tiny question, the kind it shouldn't help with.",
+  "words": 25,
+  "est_s": 10.5,
+  "audio_s": 8.24
+ },
+ {
+  "id": "vo09",
+  "section": "Task 1: search and filter",
+  "text": "Task one: find every broken cross-reference in Flask's docs, across seventy-six files. Without Code Mode, Claude took four trips to the model. With Code Mode, it took two. One script made about eighty tool calls on its own, collected every reference and every label, and compared them.",
+  "words": 47,
+  "est_s": 19.13,
+  "audio_s": 17.36
+ },
+ {
+  "id": "vo10",
+  "section": "Task 1: search and filter",
+  "text": "Both modes reached the same answer: zero broken links. Both also correctly spotted three references that point to documentation from other projects, not local files. Cost went from sixteen cents to eleven and a half. That's thirty percent cheaper, and it finished in about half the time.",
+  "words": 47,
+  "est_s": 19.13,
+  "audio_s": 17.36
+ },
+ {
+  "id": "vo11",
+  "section": "Task 1: search and filter",
+  "text": "One thing surprised us. Even with Code Mode off, Claude wrote its own checking script and ran it through the shell. Good agents already batch work. Code Mode just makes it the default.",
+  "words": 33,
+  "est_s": 13.64,
+  "audio_s": 10.8
+ },
+ {
+  "id": "vo12",
+  "section": "Task 2: rename across files",
+  "text": "Task two: rename a private helper function everywhere, then run the tests. It lives in three files. Both modes renamed it correctly, and all four hundred and ninety-one tests passed every time.",
+  "words": 32,
+  "est_s": 13.25,
+  "audio_s": 11.92
+ },
+ {
+  "id": "vo13",
+  "section": "Task 2: rename across files",
+  "text": "Cost went from thirteen and a half cents to eleven, seventeen percent cheaper. But look at the model calls: three without Code Mode, three with it. No fewer trips at all. So where did the saving come from? Hold that thought.",
+  "words": 41,
+  "est_s": 16.78,
+  "audio_s": 13.52
+ },
+ {
+  "id": "vo14",
+  "section": "Task 3: three checks at once",
+  "text": "Task three: run the tests, the linter, and the type checker, then explain any failures. Flask's tests pass and the linter is clean, but the type checker reports two errors, and every run explained both correctly.",
+  "words": 36,
+  "est_s": 14.82,
+  "audio_s": 13.68
+ },
+ {
+  "id": "vo15",
+  "section": "Task 3: three checks at once",
+  "text": "Fourteen percent cheaper. And here's an honest moment. In one Code Mode run, Claude's first script had a bug and ran nothing. It noticed, rewrote it, and got it right on the second try. That's the trade-off: when a script fails, it fails all at once.",
+  "words": 46,
+  "est_s": 18.74,
+  "audio_s": 15.04
+ },
+ {
+  "id": "vo16",
+  "section": "Task 4: the tiny question",
+  "text": "Task four was supposed to be where Code Mode loses: one quick question about one function. Other testers found Code Mode costs more on tiny tasks. We got the opposite. Twenty-five percent cheaper, thirteen and a half cents down to ten.",
+  "words": 41,
+  "est_s": 16.78,
+  "audio_s": 14.56
+ },
+ {
+  "id": "vo17",
+  "section": "The real reason: a smaller starting prompt",
+  "text": "So we looked at the very first request of every session, before Claude had done anything. With Code Mode off, it started at fifty-two thousand tokens. With Code Mode on, thirty-three thousand. Every single run.",
+  "words": 35,
+  "est_s": 14.43,
+  "audio_s": 13.28
+ },
+ {
+  "id": "vo18",
+  "section": "The real reason: a smaller starting prompt",
+  "text": "That's because of what Claude Code sends with every request. With Code Mode off, it describes twenty different tools, from Bash and Edit to agents and scheduling. With Code Mode on, it sends three, and the main one is a single tool that runs JavaScript. That's nineteen thousand fewer tokens on every request in the session. It's why even the tiny question got cheaper, and it's most of the saving on every task.",
+  "words": 73,
+  "est_s": 29.33,
+  "audio_s": 25.28
+ },
+ {
+  "id": "vo19",
+  "section": "The real reason: a smaller starting prompt",
+  "text": "The batching people talk about is real too. It's why the search task saved the most, thirty percent, by cutting the model calls in half. But on short tasks like ours, the smaller starting prompt matters more than the batching. On long sessions with lots of tool calls, expect batching to matter more.",
+  "words": 53,
+  "est_s": 21.48,
+  "audio_s": 17.52
+ },
+ {
+  "id": "vo20",
+  "section": "Scoreboard",
+  "text": "Here's everything together. Across all sixteen runs, average cost per task went from fourteen cents to eleven. That's twenty-two percent cheaper, and every answer was just as correct.",
+  "words": 28,
+  "est_s": 11.68,
+  "audio_s": 11.36
+ },
+ {
+  "id": "vo21",
+  "section": "Scoreboard",
+  "text": "Two caveats. These are two runs per task, on one model and one repo. And cents per task sounds small, but it adds up over hundreds of tasks a day, and you also stay further from the context limit.",
+  "words": 39,
+  "est_s": 15.99,
+  "audio_s": 12.8
+ },
+ {
+  "id": "vo22",
+  "section": "The permissions catch",
+  "text": "Now that line from the setup screen. In auto mode, Claude Code's safety check normally looks at every tool call before it runs. In Code Mode, it reads the script once, before it runs. It doesn't check each call the script makes, so it can't see values the script works out as it goes, like a file path it pulls out of search results.",
+  "words": 64,
+  "est_s": 25.8,
+  "audio_s": 18.88
+ },
+ {
+  "id": "vo23",
+  "section": "The permissions catch",
+  "text": "And if you use hooks to block commands like git push, check this: in Code Mode, a push can reach your hook as \"C D app, and git push\". A hook that only matches commands starting with git will miss it. Anthropic's docs say to check every part of a command, or to hook the REPL tool and read the JavaScript itself.",
+  "words": 62,
+  "est_s": 25.01,
+  "audio_s": 18.8
+ },
+ {
+  "id": "vo24",
+  "section": "The permissions catch",
+  "text": "None of this means you should avoid Code Mode. Just keep your real guardrails in rules, hooks, or a sandbox, not in the classifier.",
+  "words": 24,
+  "est_s": 10.11,
+  "audio_s": 8.32
+ },
+ {
+  "id": "vo25",
+  "section": "Should you turn it on?",
+  "text": "For most people, yes. It was cheaper on every task we tried, by fourteen to thirty percent, with the same results. Searches and multi-step jobs gain the most. But it's experimental: it can change or disappear in any release, a Code Mode session can only be resumed with Code Mode on, and you lose Remote Control, Claude in Chrome, and computer use while it's on.",
+  "words": 65,
+  "est_s": 26.19,
+  "audio_s": 22.4
+ },
+ {
+  "id": "vo26",
+  "section": "Outro",
+  "text": "The task prompts, the run script, and the log analyzer are free on GitHub, link below. Run them on your own repo and post your numbers in the comments, because your codebase isn't Flask. If this helped, subscribe. We test these tools on real code so you don't have to guess.",
+  "words": 51,
+  "est_s": 20.7,
+  "audio_s": 15.36
+ }
+]

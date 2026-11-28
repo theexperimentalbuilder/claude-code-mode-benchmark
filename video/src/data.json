@@ -1,0 +1,405 @@
+{
+ "rows": [
+  {
+   "task": "t1-doc-links",
+   "code_mode": "off",
+   "session": "61dfebb8",
+   "start_context": 52076.0,
+   "api_calls": 4.0,
+   "tool_calls": 3.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 2087.0,
+   "input_total": 249698.0,
+   "final_context": 66305.0,
+   "cost_usd": 0.1604,
+   "seconds": 22.0
+  },
+  {
+   "task": "t1-doc-links",
+   "code_mode": "off",
+   "session": "f0476a41",
+   "start_context": 52071.0,
+   "api_calls": 4.0,
+   "tool_calls": 3.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 2235.0,
+   "input_total": 250509.0,
+   "final_context": 66706.0,
+   "cost_usd": 0.1663,
+   "seconds": 26.0
+  },
+  {
+   "task": "t1-doc-links",
+   "code_mode": "on",
+   "session": "1e2e2936",
+   "start_context": 32984.0,
+   "api_calls": 2.0,
+   "tool_calls": 79.0,
+   "repl_scripts": 1.0,
+   "output_tokens": 1440.0,
+   "input_total": 74880.0,
+   "final_context": 41896.0,
+   "cost_usd": 0.1177,
+   "seconds": 12.0
+  },
+  {
+   "task": "t1-doc-links",
+   "code_mode": "on",
+   "session": "4ead47f3",
+   "start_context": 32985.0,
+   "api_calls": 2.0,
+   "tool_calls": 78.0,
+   "repl_scripts": 1.0,
+   "output_tokens": 1218.0,
+   "input_total": 74759.0,
+   "final_context": 41774.0,
+   "cost_usd": 0.1122,
+   "seconds": 11.0
+  },
+  {
+   "task": "t2-rename",
+   "code_mode": "off",
+   "session": "19936cf6",
+   "start_context": 52088.0,
+   "api_calls": 3.0,
+   "tool_calls": 2.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 480.0,
+   "input_total": 176841.0,
+   "final_context": 65438.0,
+   "cost_usd": 0.1336,
+   "seconds": 8.0
+  },
+  {
+   "task": "t2-rename",
+   "code_mode": "off",
+   "session": "91aa84fe",
+   "start_context": 52087.0,
+   "api_calls": 3.0,
+   "tool_calls": 2.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 534.0,
+   "input_total": 179541.0,
+   "final_context": 65499.0,
+   "cost_usd": 0.1375,
+   "seconds": 10.0
+  },
+  {
+   "task": "t2-rename",
+   "code_mode": "on",
+   "session": "cce681cb",
+   "start_context": 32994.0,
+   "api_calls": 3.0,
+   "tool_calls": 11.0,
+   "repl_scripts": 2.0,
+   "output_tokens": 551.0,
+   "input_total": 115650.0,
+   "final_context": 42340.0,
+   "cost_usd": 0.1118,
+   "seconds": 11.0
+  },
+  {
+   "task": "t2-rename",
+   "code_mode": "on",
+   "session": "e7398054",
+   "start_context": 32991.0,
+   "api_calls": 3.0,
+   "tool_calls": 8.0,
+   "repl_scripts": 2.0,
+   "output_tokens": 567.0,
+   "input_total": 116203.0,
+   "final_context": 41965.0,
+   "cost_usd": 0.1134,
+   "seconds": 14.0
+  },
+  {
+   "task": "t3-health",
+   "code_mode": "off",
+   "session": "2638102b",
+   "start_context": 52113.0,
+   "api_calls": 2.0,
+   "tool_calls": 3.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 733.0,
+   "input_total": 117129.0,
+   "final_context": 65016.0,
+   "cost_usd": 0.1284,
+   "seconds": 13.0
+  },
+  {
+   "task": "t3-health",
+   "code_mode": "off",
+   "session": "5989b6ae",
+   "start_context": 52106.0,
+   "api_calls": 2.0,
+   "tool_calls": 3.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 903.0,
+   "input_total": 117241.0,
+   "final_context": 65135.0,
+   "cost_usd": 0.1335,
+   "seconds": 15.0
+  },
+  {
+   "task": "t3-health",
+   "code_mode": "on",
+   "session": "5b446fd6",
+   "start_context": 33023.0,
+   "api_calls": 3.0,
+   "tool_calls": 8.0,
+   "repl_scripts": 2.0,
+   "output_tokens": 929.0,
+   "input_total": 116087.0,
+   "final_context": 42686.0,
+   "cost_usd": 0.1198,
+   "seconds": 12.0
+  },
+  {
+   "task": "t3-health",
+   "code_mode": "on",
+   "session": "61190fff",
+   "start_context": 33017.0,
+   "api_calls": 2.0,
+   "tool_calls": 4.0,
+   "repl_scripts": 1.0,
+   "output_tokens": 704.0,
+   "input_total": 74600.0,
+   "final_context": 41583.0,
+   "cost_usd": 0.1062,
+   "seconds": 8.0
+  },
+  {
+   "task": "t4-tiny",
+   "code_mode": "off",
+   "session": "7220247a",
+   "start_context": 52043.0,
+   "api_calls": 3.0,
+   "tool_calls": 2.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 618.0,
+   "input_total": 177366.0,
+   "final_context": 66007.0,
+   "cost_usd": 0.1374,
+   "seconds": 6.0
+  },
+  {
+   "task": "t4-tiny",
+   "code_mode": "off",
+   "session": "ebb32463",
+   "start_context": 52043.0,
+   "api_calls": 2.0,
+   "tool_calls": 1.0,
+   "repl_scripts": 0.0,
+   "output_tokens": 386.0,
+   "input_total": 116649.0,
+   "final_context": 64606.0,
+   "cost_usd": 0.1341,
+   "seconds": 6.0
+  },
+  {
+   "task": "t4-tiny",
+   "code_mode": "on",
+   "session": "8741ef9e",
+   "start_context": 32958.0,
+   "api_calls": 2.0,
+   "tool_calls": 2.0,
+   "repl_scripts": 1.0,
+   "output_tokens": 471.0,
+   "input_total": 74157.0,
+   "final_context": 41199.0,
+   "cost_usd": 0.1026,
+   "seconds": 6.0
+  },
+  {
+   "task": "t4-tiny",
+   "code_mode": "on",
+   "session": "ea4a4ba5",
+   "start_context": 32954.0,
+   "api_calls": 2.0,
+   "tool_calls": 2.0,
+   "repl_scripts": 1.0,
+   "output_tokens": 340.0,
+   "input_total": 74148.0,
+   "final_context": 41194.0,
+   "cost_usd": 0.1012,
+   "seconds": 6.0
+  }
+ ],
+ "agg": {
+  "t1-doc-links": {
+   "off": {
+    "cost_usd": 0.1633,
+    "api_calls": 4.0,
+    "final_context": 66505.5,
+    "start_context": 52073.5,
+    "seconds": 24.0,
+    "tool_calls": 3.0
+   },
+   "on": {
+    "cost_usd": 0.1149,
+    "api_calls": 2.0,
+    "final_context": 41835.0,
+    "start_context": 32984.5,
+    "seconds": 11.5,
+    "tool_calls": 78.5
+   }
+  },
+  "t2-rename": {
+   "off": {
+    "cost_usd": 0.1356,
+    "api_calls": 3.0,
+    "final_context": 65468.5,
+    "start_context": 52087.5,
+    "seconds": 9.0,
+    "tool_calls": 2.0
+   },
+   "on": {
+    "cost_usd": 0.1126,
+    "api_calls": 3.0,
+    "final_context": 42152.5,
+    "start_context": 32992.5,
+    "seconds": 12.5,
+    "tool_calls": 9.5
+   }
+  },
+  "t3-health": {
+   "off": {
+    "cost_usd": 0.131,
+    "api_calls": 2.0,
+    "final_context": 65075.5,
+    "start_context": 52109.5,
+    "seconds": 14.0,
+    "tool_calls": 3.0
+   },
+   "on": {
+    "cost_usd": 0.113,
+    "api_calls": 2.5,
+    "final_context": 42134.5,
+    "start_context": 33020.0,
+    "seconds": 10.0,
+    "tool_calls": 6.0
+   }
+  },
+  "t4-tiny": {
+   "off": {
+    "cost_usd": 0.1357,
+    "api_calls": 2.5,
+    "final_context": 65306.5,
+    "start_context": 52043.0,
+    "seconds": 6.0,
+    "tool_calls": 1.5
+   },
+   "on": {
+    "cost_usd": 0.1019,
+    "api_calls": 2.0,
+    "final_context": 41196.5,
+    "start_context": 32956.0,
+    "seconds": 6.0,
+    "tool_calls": 2.0
+   }
+  }
+ },
+ "tools": {
+  "off": [
+   [
+    "Agent",
+    4867
+   ],
+   [
+    "Artifact",
+    38884
+   ],
+   [
+    "AskUserQuestion",
+    5368
+   ],
+   [
+    "Bash",
+    4102
+   ],
+   [
+    "Edit",
+    1037
+   ],
+   [
+    "Glob",
+    785
+   ],
+   [
+    "Grep",
+    3362
+   ],
+   [
+    "ListAgents",
+    2051
+   ],
+   [
+    "PowerShell",
+    9871
+   ],
+   [
+    "Read",
+    2006
+   ],
+   [
+    "ReportFindings",
+    2564
+   ],
+   [
+    "ScheduleWakeup",
+    4778
+   ],
+   [
+    "SendFeedback",
+    5618
+   ],
+   [
+    "ShareOnboardingGuide",
+    1444
+   ],
+   [
+    "Skill",
+    1877
+   ],
+   [
+    "ToolSearch",
+    1506
+   ],
+   [
+    "Workflow",
+    5837
+   ],
+   [
+    "DeferredToolPlaceholder",
+    214
+   ],
+   [
+    "Write",
+    694
+   ],
+   [
+    "advisor",
+    98
+   ]
+  ],
+  "on": [
+   [
+    "Poll",
+    1321
+   ],
+   [
+    "REPL",
+    39010
+   ],
+   [
+    "advisor",
+    98
+   ]
+  ]
+ },
+ "code": {
+  "t1": "const fs = await $`git ls-files docs`.text();\nconst files = fs.trim().split('\\n');\nconst rst = files.filter(f=>/\\.(rst|md)$/.test(f));\nconst docs = new Set(files.filter(f=>f.endsWith('.rst')).map(f=>f.replace(/^docs\\//,'').replace(/\\.rst$/,'')));\nconst labels = new Set(); const content = {};\nfor (const f of rst) { content[f] = (await file(f).text()).split('\\n'); content[f].forEach(l=>{const m=l.match(/^\\.\\. _([^:]+):\\s*$/); if(m) labels.add(m[1].toLowerCase());}); }\n// also section-title labels via autosectionlabel? check conf\nconst conf = await $`rg -n \"autosectionlabel|extensions|intersphinx\" docs/conf.py`.nothrow().text();\nconst out=[];\nconst dirOf=f=>f.replace(/^docs\\//,'').split('/').slice(0,-1).join('/');\nfor (const f of rst) content[f].forEach((l,i)=>{\n  for (const m of l.matchAll(/:(doc|ref):`([^`]+)`/g)) {\n    let t=m[2]; const am=t.match(/<([^>]+)>$/); if(am) t=am[1].trim();\n    if (m[1]==='doc') {\n      if (/^https?:/.test(t)) continue;\n      let p = t.startsWith('/')? t.slice(1) : (dirOf(f)? dirOf(f)+'/':'')+t;\n      p = p.split('/').reduce((a,s)=>{ if(s==='..')a.pop(); else if(s!=='.')a.push(s); return a;},[]).join('/');\n      if(!docs.has(p)) out.push(`${f}:${i+1} -> :doc:${m[2]}`);\n    } else {\n      if(!labels.has(t.toLowerCase())) out.push(`${f}:${i+1} -> :ref:${m[2]}`);\n    }\n  }\n});\n({conf, out})",
+  "t2": "const files = [\"src/flask/sansio/app.py\",\"src/flask/sansio/blueprints.py\",\"src/flask/sansio/scaffold.py\"];\nfor (const f of files) await edit(f, \"_endpoint_from_view_func\", \"_endpoint_for_view\", {all:true});\nconst left = await $`rg -n \"_endpoint_from_view_func\" . --glob \"!.venv\"`.nothrow().text();\nconst t = await $`.venv/Scripts/python -m pytest -q`.nothrow();\n({left, exit: t.exitCode, tail: t.stdout.split(\"\\n\").slice(-8).join(\"\\n\")})",
+  "t3": "const [t,r,m]=await Promise.all([\n$`.venv/Scripts/python -m pytest -q`.nothrow(),\n$`.venv/Scripts/ruff check src`.nothrow(),\n$`.venv/Scripts/mypy src`.nothrow()]);\n({t:t.exitCode+\"\\n\"+t.stdout.slice(-6000),r:r.exitCode+\"\\n\"+r.stdout.slice(-6000),m:m.exitCode+\"\\n\"+m.stdout.slice(-6000)})"
+ }
+}

@@ -1,0 +1,1 @@
+In docs/, find every :doc: and :ref: role whose target does not exist (no matching .rst file for :doc:, no matching label for :ref:). List each broken one as file:line -> target. Don't change any files.
