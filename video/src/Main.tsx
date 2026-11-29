@@ -12,7 +12,7 @@ const p = (w: number, el: (dur: number) => React.ReactNode): Part => ({ w, el })
 const CONFIRM = { src: "broll/confirm-crop.png", aspect: 600 / 1229, focus: [0.012, 0.552, 0.965, 0.135] as [number, number, number, number] };
 
 /** One entry per VO paragraph in SCRIPT.md (vo01…vo26). Each can be split into weighted parts. */
-const VISUALS: Record<string, Part[]> = {
+export const VISUALS: Record<string, Part[]> = {
   vo01: [p(0.3, (d) => <S.HookTitle dur={d} />), p(0.4, (d) => <S.HookSplit dur={d} />), p(0.3, (d) => <S.HookStat dur={d} />)],
   vo02: [p(1, (d) => <S.LoopDiagram dur={d} />)],
   vo03: [p(1, (d) => <S.CodeModeDiagram dur={d} />)],

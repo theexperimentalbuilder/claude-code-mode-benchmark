@@ -741,3 +741,50 @@ export const Thumbnail: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+
+/* ===== THUMBNAIL OPTIONS ===== */
+const ThumbFrame: React.FC<{ children: React.ReactNode; glow?: string }> = ({ children, glow = C.on }) => (
+  <AbsoluteFill style={{ background: C.bg, fontFamily: INTER, color: C.text, overflow: "hidden" }}>
+    <AbsoluteFill style={{ background: `radial-gradient(800px 560px at 78% 45%, ${glow}40, transparent 70%)` }} />
+    <AbsoluteFill style={{ backgroundImage: `linear-gradient(${C.border}55 1px, transparent 1px), linear-gradient(90deg, ${C.border}55 1px, transparent 1px)`, backgroundSize: "48px 48px", maskImage: "radial-gradient(ellipse at 70% 50%, black 20%, transparent 75%)" }} />
+    {children}
+  </AbsoluteFill>
+);
+
+/** B: the surprise claim */
+export const ThumbB: React.FC = () => (
+  <ThumbFrame>
+    <div style={{ position: "absolute", left: 60, top: 60, width: 640 }}>
+      <div style={{ fontSize: 40, fontWeight: 900, color: C.on, letterSpacing: 2 }}>CLAUDE CODE</div>
+      <div style={{ fontSize: 118, fontWeight: 900, lineHeight: 0.95, letterSpacing: -4, marginTop: 14 }}>
+        HIDDEN<br />SETTING<br /><span style={{ color: C.green }}>−22%</span>
+      </div>
+    </div>
+    <div style={{ position: "absolute", right: 50, top: 120, width: 520, transform: "rotate(-3deg)" }}>
+      <div style={{ background: "#0E1117", border: `3px solid ${C.on}`, borderRadius: 22, padding: "26px 30px", boxShadow: `0 0 80px ${C.on}66` }}>
+        <div style={{ display: "flex", gap: 10, marginBottom: 18 }}>{["#FF5F57", "#FEBC2E", "#28C840"].map((c) => <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />)}</div>
+        <div style={{ fontFamily: MONO, fontSize: 30, lineHeight: 1.5, color: C.muted }}>$ export <span style={{ fontSize: 20 }}>CLAUDE_CODE_EXPERIMENTAL_</span><br /><span style={{ color: C.text }}>CODE_MODE=</span><span style={{ color: C.on, fontWeight: 800, fontSize: 48 }}>1</span></div>
+      </div>
+      <div style={{ marginTop: 36, marginLeft: 40, background: C.yellow, color: "#111", fontWeight: 900, fontSize: 44, padding: "14px 26px", borderRadius: 14, transform: "rotate(4deg)", display: "inline-block" }}>NOT BATCHING?!</div>
+    </div>
+  </ThumbFrame>
+);
+
+/** C: the mechanism, 20 tools -> 3 */
+export const ThumbC: React.FC = () => {
+  const off = (data.tools.off as [string, number][]).map((t) => t[0]).slice(0, 20);
+  return (
+    <ThumbFrame glow={C.green}>
+      <div style={{ position: "absolute", left: 50, top: 70, width: 520, display: "flex", flexWrap: "wrap", gap: 10, opacity: 0.85 }}>
+        {off.map((n) => <div key={n} style={{ padding: "8px 14px", borderRadius: 10, background: C.card2, border: `1px solid ${C.border}`, fontFamily: MONO, fontSize: 22, color: C.muted, textDecoration: "line-through" }}>{n}</div>)}
+      </div>
+      <div style={{ position: "absolute", left: 60, bottom: 50, fontSize: 92, fontWeight: 900, letterSpacing: -3, lineHeight: 1 }}>20 TOOLS → <span style={{ color: C.on }}>3</span></div>
+      <div style={{ position: "absolute", right: 60, top: 70, width: 560, textAlign: "right" }}>
+        <div style={{ fontSize: 40, fontWeight: 900, color: C.on, letterSpacing: 2 }}>CODE MODE</div>
+        <div style={{ fontSize: 190, fontWeight: 900, color: C.green, letterSpacing: -8, lineHeight: 1 }}>−22%</div>
+        <div style={{ fontSize: 44, fontWeight: 800, marginTop: 6 }}>same answers</div>
+      </div>
+    </ThumbFrame>
+  );
+};
